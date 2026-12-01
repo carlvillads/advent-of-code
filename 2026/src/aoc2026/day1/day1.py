@@ -1,6 +1,5 @@
 """Day 1: Dusty shed"""
 # %%
-import numpy as np
 import polars as pl
 
 from aoc2026.utils import read_input
