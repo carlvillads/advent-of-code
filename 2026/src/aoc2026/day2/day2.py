@@ -11,9 +11,9 @@ next(program)
 distance_traveled = 0
 
 for instruction in instructions:
-    for j, loc in enumerate(program, start=1):
-        if loc == instruction:
-            distance_traveled += j
+    for i, location in enumerate(program, start=1):
+        if location == instruction:
+            distance_traveled += i
             break
 
 print("part 1:", distance_traveled)
